@@ -3,7 +3,7 @@ import { NavLink, Outlet, useNavigate, Link } from 'react-router-dom';
 import {
   LayoutDashboard, Compass, CheckSquare, Target, Map, Calendar,
   FolderGit2, BookOpen, Award, ShieldCheck, UserCheck, Settings,
-  LogOut, Menu, X, Users, ShieldAlert, Sparkles, ExternalLink, Download
+  LogOut, Menu, X, Users, ShieldAlert, Sparkles, ExternalLink
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
@@ -141,17 +141,6 @@ export const DashboardLayout: React.FC = () => {
 
         {/* Footer Actions */}
         <div className="p-3 border-t border-white/[0.08] space-y-1.5">
-          <a
-            href="/AI_CareerPath_Complete_Project_Report.pdf"
-            download="AI_CareerPath_Complete_Project_Report.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 px-3 py-2 text-xs font-semibold text-orange-400 bg-orange-500/15 hover:bg-orange-500/25 border border-orange-500/30 rounded-xl transition-colors shadow-sm"
-            title="Download the official comprehensive Project Report (Chapters 1-9 & Appendices)"
-          >
-            <Download className="w-4 h-4 text-orange-400 shrink-0" />
-            <span>Download Project Report</span>
-          </a>
           <Link
             to="/verify-certificate"
             className="flex items-center gap-2 px-3 py-2 text-xs font-medium text-slate-400 hover:text-white hover:bg-white/[0.04] rounded-xl transition-colors"
@@ -219,16 +208,6 @@ export const DashboardLayout: React.FC = () => {
                 })}
               </div>
               <div className="pt-2 border-t border-white/[0.08] space-y-1">
-                <a
-                  href="/AI_CareerPath_Complete_Project_Report.pdf"
-                  download="AI_CareerPath_Complete_Project_Report.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-3 py-2 text-xs font-semibold text-orange-400 bg-orange-500/15 rounded-xl"
-                >
-                  <Download className="w-4 h-4 text-orange-400" />
-                  <span>Download Project Report</span>
-                </a>
                 <button
                   onClick={handleLogout}
                   className="w-full flex items-center gap-2 px-3 py-2 text-xs font-medium text-red-400 rounded-xl"
